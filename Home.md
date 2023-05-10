@@ -1,6 +1,8 @@
 Welcome to the 2023OSSL_miniProject wiki!
 
-[다채로운 교회 이미지]
+
+![다채로운 교회 이미지](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/assets/130723631/86c56b4f-88b6-48b7-a0bc-db6757932ec1)
+
 <개요>
 한동대 학생들은, 어느 교회를 갈까?
 
