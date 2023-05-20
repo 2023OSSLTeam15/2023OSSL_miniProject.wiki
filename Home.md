@@ -12,7 +12,7 @@
  
 **목차**
  
-**0. Home|(https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki)**
+**0. [Home](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki)**
 
 **1. 서비스**
  - 서비스 상세 (link!)
