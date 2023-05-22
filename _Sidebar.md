@@ -10,4 +10,4 @@
 * [프로젝트 참여자](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki/Project-Contributor)
 
 ### 회고
-* [회고록](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki/Momoir)
+* [회고록](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki/Memoir)
