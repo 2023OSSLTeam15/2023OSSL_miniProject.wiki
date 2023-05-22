@@ -2,6 +2,7 @@
 
 ## 교회 정보 조회
 
+![](https://i.esdrop.com/d/f/1o4cC7EVKV/uP5WZp49os.png)
 메뉴에서 1번을 선택, 등록된 교회 정보 리스트를 확인할 수 있습니다.
 
 ## 교회 등록
