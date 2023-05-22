@@ -1,3 +1,10 @@
-기술 상세
+## 사용한 언어
+- C Language
 
- [구현한 함수 설명]
+## 협업 도구
+- Kakaotalk
+- Github
+
+## IDE
+- 명령 프롬프트(cmd)
+- Visual Studio Code
