@@ -1,3 +1,7 @@
-사용 가이드
+## For 관리자
 
- [프로그램의 기능과 간단히 소개, 사용방법 소개]
+[관리자 사용 가이드](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki/Usage-Guide-Administrator)
+
+## For 사용자
+
+[사용자 사용 가이드](https://github.com/2023OSSLTeam15/2023OSSL_miniProject/wiki/Usage-Guide-User)
