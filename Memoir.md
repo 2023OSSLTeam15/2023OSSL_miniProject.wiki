@@ -3,8 +3,8 @@
 **알게 된 것**
 
 1. 깃허브 협업
+  - Organizations 활용, issue 활용, wiki 작성 등
 2. CRUD 상세 원리
-3. 
 
 **피드백**
 
