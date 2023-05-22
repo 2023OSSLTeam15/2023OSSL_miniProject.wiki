@@ -32,23 +32,23 @@
 
 ## 한 주간 교회 출석 현황 조회
 
-![](https://i.esdrop.com/d/f/1o4cC7EVKV/C1fLBOnJzw.png)
+![](https://i.esdrop.com/d/f/1o4cC7EVKV/ca2M40yckp.png)
 메뉴에서 7번을 선택, 이번 주 교회 출석 현황을 출력합니다.
 
 ## 한 달간(4주간) 교회 출석 현황 조회
 
-![](https://i.esdrop.com/d/f/1o4cC7EVKV/TizunIiQwM.png)
+![](https://i.esdrop.com/d/f/1o4cC7EVKV/1gTZLcN0JE.png)
 메뉴에서 8번을 선택, 이번 달(4주) 교회 출석 현황을 출력합니다.
 
 ## 오늘의 추천 교회 게임
 
 오늘 어느 교회를 갈지 고민된다면?
-![]()
+![](https://i.esdrop.com/d/f/1o4cC7EVKV/qd8dfvXooX.png)
 메뉴에서 9번을 선택, 저장된 리스트 중에서 랜덤으로 하나의 교회 정보를 출력하며 추천해줍니다!
 
 ## 교회 출석체크
 
-![]()
+![](https://i.esdrop.com/d/f/1o4cC7EVKV/myGHTYSlbn.png)
 메뉴에서 10번을 선택, 해당 교회의 출석 수를 +1 해줍니다.
 
 
