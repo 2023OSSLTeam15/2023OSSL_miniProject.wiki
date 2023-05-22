@@ -6,5 +6,5 @@
 - Github
 
 ## IDE
-- 명령 프롬프트(cmd)
+- 명령 프롬프트(CMD)
 - Visual Studio Code
