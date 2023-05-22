@@ -1,9 +1,9 @@
 ## 류다은
-역할: 
+역할: C언어 이용한 함수 개발 및 수정, 깃허브(이슈) 관리
 
-Github ID: 
+Github ID: dan2
 
 ## 노희수
-역할: 
+역할: 프로그램 오류 발견, WIKI 작성 및 수정
 
-Github ID: 
+Github ID: hs22200250
